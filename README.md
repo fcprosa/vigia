@@ -8,12 +8,11 @@ Las cuentas anuales de un grupo describen su perímetro a fecha de cierre; meses
 
 ## Caso
 
-PDF: [caso-logista.pdf](caso-logista.pdf) (2 páginas).
+PDF: [caso-logista.pdf](caso-logista.pdf).
 
 Grupo Logista Integral, S.A. Cuentas consolidadas ESEF, cierre 2025-09-30, fuente CNMV.
 
-1. **Compañía de Distribución Integral de Publicaciones Logista, S.L.U.** El anexo (bloque 82) la recoge al 100 %. El BORME de 25/05/2026 (anuncio 247916) cambia la denominación a AQUITANIA PUBLICACIONES SL. El BORME de 26/05/2026 (anuncio 250237) inscribe socio único BOYACA SL.
-2. **Logista Regional de Publicaciones, S.A.U.** El anexo la recoge al 100 % indirecto. El BORME de 21/05/2026 (anuncio 240686) inscribe socio único COMPAÑIA DE DISTRIBUCION INTEGRAL DE PUBLICACIONES, sociedad del perímetro: reorganización interna.
+**Compañía de Distribución Integral de Publicaciones Logista, S.L.U.** El anexo (bloque 82) la recoge al 100 %. El BORME de 25/05/2026 (anuncio 247916) cambia la denominación a AQUITANIA PUBLICACIONES SL. El BORME de 26/05/2026 (anuncio 250237) inscribe socio único BOYACA SL. BOYACA SL no figura entre las 50 participadas del anexo.
 
 Cada línea del PDF cita el bloque ESEF o el anuncio BORME, con enlace al BOE. Los nombres de personas físicas están omitidos.
 
@@ -28,19 +27,17 @@ Medidos el 20/12/2026 sobre la demo local, consulta a la base tras reconstruir e
 | Métrica | Valor |
 |---|---|
 | Participadas con nombre verificado | 50 |
+| Localizadas en Madrid, Navarra, Almería o Zaragoza | 14 |
+| No localizadas en esas 4 provincias | 36 |
 | Campos verificados | 226 |
 | Campos no verificados | 0 |
-| PROPIEDAD_CAMBIADA | 2 |
-| COHERENTE | 13 |
-
-Cronómetro sobre 10 participadas, con ESEF y BORME ya descargados: revisión manual 15,8 s (volcado + lectura); Vigía 10 s (fichas + lectura). No es el tiempo de un analista que busca cada PDF en el BOE.
 
 ## Límites
 
+- 36 de 50 participadas no localizadas en las 4 provincias cargadas.
 - Solo se ve el socio único: el BORME no publica accionistas de SL con varios socios.
 - No se sabe quién está por encima de una sociedad sin accionistas públicos (hace falta RCTIR / RETIR / base notarial con credencial).
 - El BORME cargado cubre Madrid, Navarra, Almería y Zaragoza.
-- Uno de los dos casos es reorganización interna del perímetro.
 - Un cambio de órgano de administración sin cambio de socio único puede quedar como coherente.
 - La máquina propone revisar el expediente. La decisión es del analista.
 
